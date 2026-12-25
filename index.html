@@ -11,7 +11,9 @@
 <meta property="og:description" content="Meds &amp; doses, shared by family.">
 <link rel="icon" href="assets/zelo.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
+<script src="theme.js" defer></script>
 </head>
 <body class="home">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -21,7 +23,7 @@
 </svg>
 <header>
 <a class="brand" href="index.html"><img src="assets/zelo.svg" alt=""><span>Zelo</span></a>
-<nav><a href="about/index.html">About</a><a href="support/index.html">Support</a><a href="privacy/index.html">Privacy</a><a href="license/index.html">License</a></nav>
+<div class="end"><nav><a href="about/index.html">About</a><a href="support/index.html">Support</a><a href="privacy/index.html">Privacy</a><a href="license/index.html">License</a></nav><button class="theme" type="button" aria-label="Switch to dark mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button></div>
 </header>
 <main>
 <section class="hero">
@@ -32,22 +34,9 @@
 <div class="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg><span><small>Coming soon</small>For iPhone on the App Store</span></div>
 </div>
 
-<div class="stage" aria-label="Zelo’s Today screen, showing the day’s doses for two pets">
-<div class="phone" aria-hidden="true"><div class="screen">
-<div class="status">9:41<i></i><b><svg viewBox="0 0 24 24"><path d="M4 18v-3m5 3v-6m5 6V9m5 9V5"/></svg></b></div>
-<h3>Today</h3>
-<div class="chips"><span>All</span><span><i class="pet"><svg><use href="#paw"/></svg></i>Luna</span><span><i class="pet max"><svg><use href="#paw"/></svg></i>Max</span></div>
-<div class="sum"><div class="ring">4/7</div><div><p>Saturday, December 26</p><strong>1 late dose</strong><p><em>Antibiotic</em> now · <em>Eye drops</em> 2:00 PM</p></div></div>
-<div class="section"><i class="pet"><svg><use href="#bell"/></svg></i><div><b>Now</b><span>1 late · 1 due now</span></div></div>
-<div class="rows">
-<div class="row"><time>9:00 AM</time><i class="pet max"><svg><use href="#paw"/></svg></i><div><b>Antibiotic</b><span>Max · 1 tablet</span><br><em class="tag">! Late</em></div><i class="dot"></i></div>
-<div class="row"><time>10:30 AM</time><i class="pet"><svg><use href="#paw"/></svg></i><div><b>Eye drops</b><span>Luna · 1 drop</span><br><em class="tag due">Due</em></div><i class="dot" style="--c:var(--lavender)"></i></div>
-<div class="row"><time>8:00 AM</time><i class="pet"><svg><use href="#paw"/></svg></i><div><b>Probiotic</b><span>Luna · 2 ml</span><br><em class="tag given">Given by Mariana</em></div><i class="dot done"><svg><use href="#check"/></svg></i></div>
-<div class="row"><time>8:05 AM</time><i class="pet max"><svg><use href="#paw"/></svg></i><div><b>Joint support</b><span>Max · 1 chew</span><br><em class="tag given">Given by you</em></div><i class="dot done"><svg><use href="#check"/></svg></i></div>
-</div>
-<div class="tabs"><span><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1v-8Z"/></svg></span><span><svg viewBox="0 0 24 24"><use href="#paw"/></svg></span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14a4.5 4.5 0 0 1 4.5 4.5"/></svg></span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3m0 13v3M2.5 12h3m13 0h3M5.3 5.3l2.1 2.1m9.2 9.2 2.1 2.1m0-13.4-2.1 2.1m-9.2 9.2-2.1 2.1"/></svg></span></div>
-</div></div>
-<div class="note" aria-hidden="true"><img src="assets/zelo.svg" alt=""><div><b>Zelo <small>now</small></b><span>Mariana gave Luna her Probiotic.</span></div></div>
+<div class="stage">
+<div class="phone"><img class="shot-light" src="assets/screens/today-light.jpg" width="1000" height="2174" alt="Zelo’s Today screen: the day’s progress, the dose due now and each pet’s doses" decoding="async"><img class="shot-dark" src="assets/screens/today-dark.jpg" width="1000" height="2174" alt="Zelo’s Today screen: the day’s progress, the dose due now and each pet’s doses" loading="lazy" decoding="async"></div>
+<div class="note" aria-hidden="true"><img src="assets/zelo.svg" alt=""><div><b>Zelo <small>now</small></b><span>Mariana gave Mel her eye drops.</span></div></div>
 <div class="alarm" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#bell"/></svg>Alarm · Antibiotic</div>
 </div>
 </section>
@@ -69,6 +58,16 @@
 <div><i class="pet" style="--t:var(--late)"><svg viewBox="0 0 24 24"><use href="#bell"/></svg></i><h3>Reminders and alarms</h3><p>A reminder at dose time and another when it’s late. Important medications can ring as an alarm, even in silent mode.</p></div>
 <div><i class="pet" style="--t:var(--soft)"><svg viewBox="0 0 24 24"><path d="M4 20V10m6 10V4m6 16v-7m4 7H3"/></svg></i><h3>Complete history</h3><p>A chart of the last two weeks, a calendar, and a daily record of every dose.</p></div>
 <div><i class="pet" style="--t:var(--sky)"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/><circle cx="12" cy="12" r="9"/></svg></i><h3>Every kind of medicine</h3><p>Tablets, drops, injections, ointments and more, each with its own icon and dose.</p></div>
+</section>
+
+<section class="intro">
+<h2>A closer look.</h2>
+<p>Built for iOS 26, with Liquid Glass, in light and dark.</p>
+</section>
+<section class="gallery" aria-label="Screenshots">
+<figure><div class="phone"><img class="shot-light" src="assets/screens/dose-light.jpg" width="1000" height="2174" alt="The dose screen with I gave it, Snooze 10 min and Skip" loading="lazy" decoding="async"><img class="shot-dark" src="assets/screens/dose-dark.jpg" width="1000" height="2174" alt="The dose screen with I gave it, Snooze 10 min and Skip" loading="lazy" decoding="async"></div><figcaption><b>Dose time</b>Give, snooze or skip from the reminder or the alarm.</figcaption></figure>
+<figure><div class="phone"><img class="shot-light" src="assets/screens/history-light.jpg" width="1000" height="2174" alt="History with a 14-day chart and each dose with who recorded it" loading="lazy" decoding="async"><img class="shot-dark" src="assets/screens/history-dark.jpg" width="1000" height="2174" alt="History with a 14-day chart and each dose with who recorded it" loading="lazy" decoding="async"></div><figcaption><b>History</b>Two weeks at a glance, and who gave every dose.</figcaption></figure>
+<figure><div class="phone"><img class="shot-light" src="assets/screens/pet-light.jpg" width="1000" height="2174" alt="A pet’s profile with its medications and schedules" loading="lazy" decoding="async"><img class="shot-dark" src="assets/screens/pet-dark.jpg" width="1000" height="2174" alt="A pet’s profile with its medications and schedules" loading="lazy" decoding="async"></div><figcaption><b>Each pet</b>Medications in treatment, schedules and ended treatments.</figcaption></figure>
 </section>
 
 <section class="private">
