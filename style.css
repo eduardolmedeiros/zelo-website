@@ -13,6 +13,7 @@
   }
 }
 * {box-sizing:border-box}
+html,body {overflow-x:clip}
 body {
   margin:0;background:var(--canvas);color:var(--text);
   font:17px/1.6 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,sans-serif;
@@ -96,7 +97,7 @@ header nav a[aria-current="page"] {background:var(--lavender);color:var(--on-acc
 .tabs span {display:grid;place-items:center;width:44px;height:30px;border-radius:999px}
 .tabs span:first-child {background:color-mix(in srgb,var(--lavender) 15%,transparent)}
 .tabs span:first-child svg {color:var(--lavender)}
-.note {position:absolute;right:-170px;top:56px;width:250px;display:flex;gap:10px;align-items:center;padding:11px 13px;border-radius:20px;background:color-mix(in srgb,var(--card) 88%,transparent);border:1px solid var(--line);box-shadow:0 18px 40px -16px color-mix(in srgb,var(--shadow) 45%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font-size:12px;line-height:1.35}
+.note {position:absolute;right:-120px;top:22px;width:250px;display:flex;gap:10px;align-items:center;padding:11px 13px;border-radius:20px;background:color-mix(in srgb,var(--card) 88%,transparent);border:1px solid var(--line);box-shadow:0 18px 40px -16px color-mix(in srgb,var(--shadow) 45%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font-size:12px;line-height:1.35}
 .note img {width:32px;height:32px;border-radius:8px}
 .note b {display:flex;justify-content:space-between;font-size:12px}
 .note b small {font-weight:500;color:var(--subtext)}
@@ -145,7 +146,7 @@ footer nav {gap:18px}
 footer nav a {color:var(--subtext)}
 
 @media (max-width:1100px) {
-  .note {right:-90px}
+  .note {right:-40px}
   .alarm {left:-30px}
 }
 @media (max-width:980px) {
