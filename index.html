@@ -3,61 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zelo: Pet Care &amp; Reminders for iPhone</title>
-<meta name="description" content="Zelo helps your family give pets their medication on time: the next dose, what was already given, and who gave it. Shared through iCloud.">
+<title>Zelo: Pet Care &amp; Reminders</title>
+<meta name="description" content="Zelo: Pet Care &amp; Reminders helps your family give pets their medication on time. See the next dose, what was already given, and who gave it. Shared through iCloud.">
 <meta name="theme-color" content="#f4f0e9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#171615" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Zelo: Pet Care &amp; Reminders">
+<meta property="og:description" content="Meds &amp; doses, shared by family.">
 <link rel="icon" href="assets/zelo.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="paw" viewBox="0 0 24 24"><circle cx="5.5" cy="10.5" r="2.3"/><circle cx="9.3" cy="6" r="2.3"/><circle cx="14.7" cy="6" r="2.3"/><circle cx="18.5" cy="10.5" r="2.3"/><path d="M12 11.5c-3.2 0-6.3 4.2-6.3 6.8 0 1.6 1.3 2.7 2.9 2.7 1.3 0 2.1-.7 3.4-.7s2.1.7 3.4.7c1.6 0 2.9-1.1 2.9-2.7 0-2.6-3.1-6.8-6.3-6.8Z"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4l2-2ZM10 21h4"/></symbol>
+</svg>
 <header>
 <a class="brand" href="index.html"><img src="assets/zelo.svg" alt=""><span>Zelo</span></a>
 <nav><a href="about/index.html">About</a><a href="support/index.html">Support</a><a href="privacy/index.html">Privacy</a><a href="license/index.html">License</a></nav>
 </header>
 <main>
 <section class="hero">
-<img src="assets/zelo.svg" alt="Zelo app icon">
 <div>
-<span class="badge">Coming soon to iPhone</span>
+<span class="name"><img src="assets/zelo.svg" alt="">Zelo: Pet Care &amp; Reminders</span>
 <h1>Every dose, <em>shared</em> with the people who care.</h1>
-<p>Zelo helps your family look after your pets’ medications. See the next dose, what was already given, and who gave it, at a glance.</p>
+<p class="lede">Meds and doses, shared by family. Zelo shows the next dose, what was already given, and who gave it, so no pet misses a dose or gets one twice.</p>
+<div class="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg><span><small>Coming soon</small>For iPhone on the App Store</span></div>
 </div>
+
+<div class="stage" aria-label="Zelo’s Today screen, showing the day’s doses for two pets">
+<div class="phone" aria-hidden="true"><div class="screen">
+<div class="status">9:41<i></i><b><svg viewBox="0 0 24 24"><path d="M4 18v-3m5 3v-6m5 6V9m5 9V5"/></svg></b></div>
+<h3>Today</h3>
+<div class="chips"><span>All</span><span><i class="pet"><svg><use href="#paw"/></svg></i>Luna</span><span><i class="pet max"><svg><use href="#paw"/></svg></i>Max</span></div>
+<div class="sum"><div class="ring">4/7</div><div><p>Saturday, December 26</p><strong>1 late dose</strong><p><em>Antibiotic</em> now · <em>Eye drops</em> 2:00 PM</p></div></div>
+<div class="section"><i class="pet"><svg><use href="#bell"/></svg></i><div><b>Now</b><span>1 late · 1 due now</span></div></div>
+<div class="rows">
+<div class="row"><time>9:00 AM</time><i class="pet max"><svg><use href="#paw"/></svg></i><div><b>Antibiotic</b><span>Max · 1 tablet</span><br><em class="tag">! Late</em></div><i class="dot"></i></div>
+<div class="row"><time>10:30 AM</time><i class="pet"><svg><use href="#paw"/></svg></i><div><b>Eye drops</b><span>Luna · 1 drop</span><br><em class="tag due">Due</em></div><i class="dot" style="--c:var(--lavender)"></i></div>
+<div class="row"><time>8:00 AM</time><i class="pet"><svg><use href="#paw"/></svg></i><div><b>Probiotic</b><span>Luna · 2 ml</span><br><em class="tag given">Given by Mariana</em></div><i class="dot done"><svg><use href="#check"/></svg></i></div>
+<div class="row"><time>8:05 AM</time><i class="pet max"><svg><use href="#paw"/></svg></i><div><b>Joint support</b><span>Max · 1 chew</span><br><em class="tag given">Given by you</em></div><i class="dot done"><svg><use href="#check"/></svg></i></div>
+</div>
+<div class="tabs"><span><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1v-8Z"/></svg></span><span><svg viewBox="0 0 24 24"><use href="#paw"/></svg></span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14a4.5 4.5 0 0 1 4.5 4.5"/></svg></span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3m0 13v3M2.5 12h3m13 0h3M5.3 5.3l2.1 2.1m9.2 9.2 2.1 2.1m0-13.4-2.1 2.1m-9.2 9.2-2.1 2.1"/></svg></span></div>
+</div></div>
+<div class="note" aria-hidden="true"><img src="assets/zelo.svg" alt=""><div><b>Zelo <small>now</small></b><span>Mariana gave Luna her Probiotic.</span></div></div>
+<div class="alarm" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#bell"/></svg>Alarm · Antibiotic</div>
+</div>
+</section>
+
+<section class="questions" aria-label="What Zelo answers">
+<div><i class="pet" style="--t:var(--lavender)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></i><div><h2>What’s next?</h2><p>Late and due doses come first, then the rest of the day.</p></div></div>
+<div><i class="pet" style="--t:var(--sage)"><svg viewBox="0 0 24 24"><use href="#check"/></svg></i><div><h2>What was given?</h2><p>Every dose, given or skipped, in one shared history.</p></div></div>
+<div><i class="pet" style="--t:var(--peach)"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></i><div><h2>Who gave it?</h2><p>Each record shows who gave the dose, and when.</p></div></div>
+</section>
+
+<section class="intro">
+<h2>Made for families who share the care.</h2>
+<p>Whether it’s a week of antibiotics or a lifelong treatment, Zelo keeps everyone on the same page.</p>
 </section>
 <section id="features" aria-label="Features">
-<div>
-<span class="icon" style="--c:var(--lavender)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-<h2>Today at a glance</h2>
-<p>Late and due doses come first, then the rest of the day for each pet. Swipe a dose to give it, skip it or undo.</p>
-</div>
-<div>
-<span class="icon" style="--c:var(--peach)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4"/></svg></span>
-<h2>Flexible schedules</h2>
-<p>Times of day or every few hours, repeating weekly, monthly or on your own rule, or a single dose. Set how long a treatment lasts.</p>
-</div>
-<div>
-<span class="icon" style="--c:var(--sage)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5a4.5 4.5 0 0 1 4.5 4.5"/></svg></span>
-<h2>A shared care team</h2>
-<p>Invite family and caregivers through iCloud as owners, co-owners or caregivers. Everyone sees the same doses, with no account to create.</p>
-</div>
-<div>
-<span class="icon" style="--c:var(--late)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4l2-2ZM10 21h4"/></svg></span>
-<h2>Reminders and alarms</h2>
-<p>A reminder at dose time and another when a dose is late. Important medications can ring as an alarm, even in silent mode.</p>
-</div>
-<div>
-<span class="icon" style="--c:var(--soft)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H3"/></svg></span>
-<h2>Complete history</h2>
-<p>A chart of the last two weeks, a calendar and a daily record of every dose: who gave it, when, and what was skipped.</p>
-</div>
-<div>
-<span class="icon" style="--c:var(--lavender)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
-<h2>Private by design</h2>
-<p>Your pets’ data lives on your iPhone and in your iCloud. No ads, no tracking, and no server of ours in between.</p>
-</div>
+<div><i class="pet" style="--t:var(--lavender)"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1v-8Z"/></svg></i><h3>Today at a glance</h3><p>See each pet’s doses for the day. Swipe a dose to give it, skip it or undo.</p></div>
+<div><i class="pet" style="--t:var(--peach)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4"/></svg></i><h3>Flexible schedules</h3><p>Times of day or every few hours, weekly, monthly or your own rule. Set how long a treatment lasts.</p></div>
+<div><i class="pet" style="--t:var(--sage)"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14a4.5 4.5 0 0 1 4.5 4.5"/></svg></i><h3>A shared care team</h3><p>Invite family and caregivers through iCloud as owners, co-owners or caregivers.</p></div>
+<div><i class="pet" style="--t:var(--late)"><svg viewBox="0 0 24 24"><use href="#bell"/></svg></i><h3>Reminders and alarms</h3><p>A reminder at dose time and another when it’s late. Important medications can ring as an alarm, even in silent mode.</p></div>
+<div><i class="pet" style="--t:var(--soft)"><svg viewBox="0 0 24 24"><path d="M4 20V10m6 10V4m6 16v-7m4 7H3"/></svg></i><h3>Complete history</h3><p>A chart of the last two weeks, a calendar, and a daily record of every dose.</p></div>
+<div><i class="pet" style="--t:var(--sky)"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/><circle cx="12" cy="12" r="9"/></svg></i><h3>Every kind of medicine</h3><p>Tablets, drops, injections, ointments and more, each with its own icon and dose.</p></div>
+</section>
+
+<section class="private">
+<div><h2>Private by design.</h2><p>Your pets’ data lives on your iPhone and in your own iCloud. There’s no server of ours in between.</p></div>
+<ul>
+<li><svg viewBox="0 0 24 24"><use href="#check"/></svg>No account to create</li>
+<li><svg viewBox="0 0 24 24"><use href="#check"/></svg>No ads or tracking</li>
+<li><svg viewBox="0 0 24 24"><use href="#check"/></svg>English and Portuguese</li>
+</ul>
 </section>
 </main>
-<footer><span>© 2026 Zelo</span><nav><a href="support/index.html">Support</a><a href="privacy/index.html">Privacy</a><a href="license/index.html">License</a></nav></footer>
+<footer><span>© 2026 Zelo: Pet Care &amp; Reminders</span><nav><a href="support/index.html">Support</a><a href="privacy/index.html">Privacy</a><a href="license/index.html">License</a></nav></footer>
 </body>
 </html>
