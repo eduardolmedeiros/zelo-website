@@ -11,6 +11,10 @@
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
 <link rel="stylesheet" href="../style.css?v=2">
 <script src="../theme.js" defer></script>
+
+<link rel="stylesheet" href="contact.css">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="contact.js" defer></script>
 </head>
 <body>
 <header>
@@ -21,6 +25,25 @@
 <article>
 <h1>Support</h1>
 <p>Need help, or have an idea for Zelo? Email <a href="mailto:zelo.support@emedeiros.me">zelo.support@emedeiros.me</a>. It helps to include your iPhone model, iOS version and what you were doing.</p>
+
+<form class="contact-form" data-app="zelo" method="post">
+  <div class="contact-row">
+    <label><span data-i18n="formName">Name</span><input name="name" autocomplete="name" maxlength="100" required></label>
+    <label><span data-i18n="formEmail">Email</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+  </div>
+  <div class="contact-row">
+    <label><span data-i18n="formCategory">Category</span><select name="category"><option value="general" data-i18n="formGeneral">General inquiry</option><option value="bug" data-i18n="formBug">Bug report</option><option value="feature" data-i18n="formFeature">Feature request</option><option value="billing" data-i18n="formBilling">Subscription & billing</option><option value="privacy" data-i18n="formPrivacy">Privacy request</option></select></label>
+    <label><span data-i18n="formPlatform">Platform</span><select name="platform"><option value="iOS" selected>iOS</option><option value="iPadOS">iPadOS</option><option value="macOS">macOS</option><option value="tvOS">tvOS</option><option value="other" data-i18n="formOther">Other</option></select></label>
+  </div>
+  <label><span data-i18n="formMessage">Message</span><textarea name="message" rows="6" maxlength="4000" required aria-describedby="contact-hint"></textarea></label>
+  <p id="contact-hint" class="contact-note" data-i18n="formHint">Do not include passwords, payment information or private medical information.</p>
+  <div hidden><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+  <p class="contact-note"><span data-i18n="formNotice">Cloudflare verifies submissions and delivers your message to our support inbox.</span> <a href="../privacy/" data-i18n="formPrivacyLink">Privacy policy</a>.</p>
+  <div class="cf-turnstile" data-sitekey="0x4AAAAAAHCaWxlx-AIiuPoS" data-action="contact" data-size="flexible"></div>
+  <button class="contact-submit" type="submit" data-i18n="formSend" disabled>Send message</button>
+  <p class="contact-status" role="status" aria-live="polite"></p>
+  <noscript><p class="contact-note" data-i18n="formNoScript">JavaScript is required for this form. You can also contact us by email.</p></noscript>
+</form>
 <h2>How do I add a pet and its medication?</h2>
 <p>In Pets, add a new pet. Give the pet a name, species and photo, then add a medication with its dose, schedule and how long the treatment lasts.</p>
 <h2>How do I record a dose?</h2>
