@@ -9,7 +9,7 @@ if [ ! -d .git ]; then git init -b main; fi
 if ! git remote get-url origin >/dev/null 2>&1; then git remote add origin "$url"; fi
 test "$(git remote get-url origin)" = "$url"
 test "$(git symbolic-ref --short HEAD)" = main
-git add .gitignore .nojekyll CNAME README.md publicar.sh index.html style.css about/index.html support/index.html privacy/index.html license/index.html theme.js assets/{zelo.svg,apple-touch-icon.png} assets/screens/*.jpg
+git add .gitignore .nojekyll CNAME README.md publicar.sh index.html style.css about/index.html support/index.html privacy/index.html license/index.html theme.js locales.js i18n.js assets/{zelo.svg,apple-touch-icon.png} assets/screens/*.jpg
 if ! git diff --cached --quiet; then git commit -m 'Prepare Zelo website for GitHub Pages'; fi
 if ! gh repo view "$repo" --json name >/dev/null 2>&1; then
   gh repo create "$repo" --public --description 'Website for Zelo: Pet Care & Reminders' --homepage "https://$domain"

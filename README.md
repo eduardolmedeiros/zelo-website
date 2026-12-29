@@ -4,6 +4,8 @@ Website for **Zelo: Pet Care & Reminders**, served by GitHub Pages at <https://z
 
 Plain HTML and one stylesheet, with no build step. The palette (oat and lavender) and the rounded system font follow the app's `Design.swift`. The page follows the system's light or dark appearance until the visitor picks one with the button in the header (`theme.js`, saved in `localStorage`).
 
+Six languages: English, Brazilian Portuguese, Spanish, French, German and Dutch, the same as the app. The page text is English; `locales.js` holds every language, keyed by the `data-i18n` (inner HTML), `data-i18n-alt` and `data-i18n-aria` attributes, and `i18n.js` applies it. Without `?lang=`, the site uses the first supported system language and falls back to English. The menu in the header changes the language and keeps it in links between pages, with no cookies or storage. Change every language together; app words (Today, History, Care Team…) follow the app's `Localizable.xcstrings`.
+
 | Page | Path |
 | --- | --- |
 | Home | `index.html` |

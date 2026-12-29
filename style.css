@@ -173,3 +173,12 @@ footer nav a {color:var(--subtext)}
   footer {flex-direction:column;align-items:flex-start;gap:10px}
 }
 @media (max-width:400px) {.note {right:-8px}.alarm {left:-4px}}
+
+/* Language menu: same pill as the theme button, in light and dark. */
+.language {position:relative;display:block;flex:none}
+.language::after {content:"";position:absolute;right:14px;top:50%;width:6px;height:6px;border:solid var(--subtext);border-width:0 1.8px 1.8px 0;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.language select {appearance:none;-webkit-appearance:none;height:42px;padding:0 34px 0 16px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 80%,transparent);color:var(--text);font:600 15px ui-rounded,"SF Pro Rounded",system-ui,-apple-system,sans-serif;cursor:pointer}
+.language select:hover {color:var(--lavender)}
+.language select:focus-visible {outline:2px solid var(--lavender);outline-offset:2px}
+.language option {background:var(--card);color:var(--text)}
+@media (max-width:700px) {.language select {width:132px;font-size:14px}}
