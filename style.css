@@ -188,7 +188,9 @@ footer nav a {color:var(--subtext)}
   .language {margin-left:auto}
   header nav {order:1;width:100%}
   header nav a {flex:1;text-align:center;padding-inline:6px}
-  .language select {width:42px;padding:0;color:transparent}
+  /* Hover also fires on tap, so the name stays hidden there too; the globe takes the hover color instead. */
+  .language select,.language select:hover {width:42px;padding:0;color:transparent;-webkit-text-fill-color:transparent}
+  .language:hover .language-icon {color:var(--lavender)}
   .language::after {display:none}
   .language-icon {left:12px}
 }
