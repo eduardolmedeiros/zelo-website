@@ -136,6 +136,8 @@ header nav a[aria-current="page"] {background:var(--lavender);color:var(--on-acc
 article {max-width:720px;padding:40px 24px 72px;margin:auto;overflow-wrap:anywhere}
 article h1 {font-size:clamp(36px,5vw,52px);margin-bottom:24px}
 article h2 {font-size:22px;margin:36px 0 10px}
+article .pular a {font-weight:600;text-underline-offset:4px}
+article .contato {scroll-margin-top:96px;margin-top:48px}
 article p,article ul {margin:0 0 16px}
 article ul {padding-left:22px}
 article li {margin-bottom:6px}

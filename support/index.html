@@ -9,7 +9,7 @@
 <link rel="icon" href="../assets/zelo.svg">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
-<link rel="stylesheet" href="../style.css?v=3">
+<link rel="stylesheet" href="../style.css?v=4">
 <script src="../locales.js?v=1" defer></script>
 <script src="../i18n.js?v=1" defer></script>
 <script src="../theme.js?v=2" defer></script>
@@ -26,8 +26,31 @@
 <main>
 <article>
 <h1 data-i18n="supportTitle">Support</h1>
-<p data-i18n="supportIntro">Need help, or have an idea for Zelo? Use the form below. It helps to include your iPhone model, iOS version and what you were doing.</p>
-
+<p data-i18n="supportIntro">Most answers are below. Still need help, or have an idea for Zelo? Write to us.</p>
+<p class="pular"><a href="#contact" data-i18n="contactJump">Write to us ↓</a></p>
+<h2 data-i18n="sq1">How do I add a pet and its medication?</h2>
+<p data-i18n="sa1">In Pets, add a new pet. Give the pet a name, species and photo, then add a medication with its dose, schedule and how long the treatment lasts.</p>
+<h2 data-i18n="sq2">How do I record a dose?</h2>
+<p data-i18n="sa2">In Today, swipe a dose to give it or skip it. If you made a mistake, swipe again to undo. You can also record a dose from its reminder or alarm.</p>
+<h2 data-i18n="sq3">How do I share a pet with my family?</h2>
+<p data-i18n="sa3">Open the pet’s Care Team and invite people through iCloud sharing. Choose a role for each person: owner, co-owner or caregiver. Everyone needs an iPhone signed in to iCloud.</p>
+<h2 data-i18n="sq8">Can I snooze a dose?</h2>
+<p data-i18n="sa8">Yes. The reminder and the alarm open the dose, where you can give it, snooze it for 10 minutes or skip it.</p>
+<h2 data-i18n="sq4">Someone gave a dose but I don’t see it</h2>
+<p data-i18n="sa4">Changes travel through iCloud and usually arrive within seconds. Check that both iPhones are online and signed in to iCloud, and that Zelo can use iCloud in Settings › your name › iCloud.</p>
+<h2 data-i18n="sq5">Two of us recorded the same dose</h2>
+<p data-i18n="sa5">Zelo keeps both records and asks you to review them in History, so you can see who gave the dose and when.</p>
+<h2 data-i18n="sq6">I don’t get reminders or alarms</h2>
+<p data-i18n="sa6">Allow notifications for Zelo in Settings on your iPhone. Alarms are turned on for each medication and need permission for alarms. Each iPhone has its own reminder and alarm settings in Zelo’s Settings.</p>
+<h2 data-i18n="sq9">Why did I get a second reminder?</h2>
+<p data-i18n="sa9">Zelo reminds you at the time of a dose, and once more when it is late. Each medication has its own Late after time. You can turn off the second reminder, and the one when someone else records a dose, in Zelo’s Settings.</p>
+<h2 data-i18n="sq7">How do I delete a pet or a treatment?</h2>
+<p data-i18n="sa7">End a treatment or archive a pet first. Then you can delete it with all its records. Deleting removes it for everyone who cares for that pet.</p>
+<h2 data-i18n="sq10">Which iPhone do I need?</h2>
+<p data-i18n="sa10">An iPhone with iOS 26 or later. To share a pet, everyone needs their own iPhone with Zelo, signed in to iCloud.</p>
+<section class="contato" id="contact">
+<h2 data-i18n="contactTitle">Still need help?</h2>
+<p data-i18n="contactText">It helps to include your iPhone model, iOS version and what you were doing.</p>
 <form id="contact-form" class="contact-form" data-app="zelo" method="post">
   <div class="contact-row">
     <label><span data-i18n="formName">Name</span><input name="name" autocomplete="name" maxlength="100" required></label>
@@ -57,20 +80,7 @@
   <p class="contact-status" role="status" aria-live="polite"></p>
   <noscript><p class="contact-note" data-i18n="formNoScript">JavaScript is required for this form.</p></noscript>
 </form>
-<h2 data-i18n="sq1">How do I add a pet and its medication?</h2>
-<p data-i18n="sa1">In Pets, add a new pet. Give the pet a name, species and photo, then add a medication with its dose, schedule and how long the treatment lasts.</p>
-<h2 data-i18n="sq2">How do I record a dose?</h2>
-<p data-i18n="sa2">In Today, swipe a dose to give it or skip it. If you made a mistake, swipe again to undo. You can also record a dose from its reminder or alarm.</p>
-<h2 data-i18n="sq3">How do I share a pet with my family?</h2>
-<p data-i18n="sa3">Open the pet’s Care Team and invite people through iCloud sharing. Choose a role for each person: owner, co-owner or caregiver. Everyone needs an iPhone signed in to iCloud.</p>
-<h2 data-i18n="sq4">Someone gave a dose but I don’t see it</h2>
-<p data-i18n="sa4">Changes travel through iCloud and usually arrive within seconds. Check that both iPhones are online and signed in to iCloud, and that Zelo can use iCloud in Settings › your name › iCloud.</p>
-<h2 data-i18n="sq5">Two of us recorded the same dose</h2>
-<p data-i18n="sa5">Zelo keeps both records and asks you to review them in History, so you can see who gave the dose and when.</p>
-<h2 data-i18n="sq6">I don’t get reminders or alarms</h2>
-<p data-i18n="sa6">Allow notifications for Zelo in Settings on your iPhone. Alarms are turned on for each medication and need permission for alarms. Each iPhone has its own reminder and alarm settings in Zelo’s Settings.</p>
-<h2 data-i18n="sq7">How do I delete a pet or a treatment?</h2>
-<p data-i18n="sa7">End a treatment or archive a pet first. Then you can delete it with all its records. Deleting removes it for everyone who cares for that pet.</p>
+</section>
 <h2 data-i18n="supportPrivacy">Privacy</h2>
 <p data-i18n="supportPrivacyText">Zelo has no accounts, advertising or tracking. Read the <a href="../privacy/index.html">Privacy Policy</a>.</p>
 </article>
